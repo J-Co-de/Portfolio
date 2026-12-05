@@ -75,7 +75,7 @@ a:focus-visible {
   border-top: 1px solid var(--line);
 }
 
-main > section[id] {
+main>section[id] {
   scroll-margin-top: var(--sticky-header-offset);
 }
 
@@ -549,7 +549,7 @@ main > section[id] {
   align-items: center;
 }
 
-.section-heading > .eyebrow {
+.section-heading>.eyebrow {
   grid-column: 1 / -1;
 }
 
@@ -614,7 +614,7 @@ main > section[id] {
   padding-left: 12px;
 }
 
-.workflow-steps li + li {
+.workflow-steps li+li {
   border-left: 1px solid var(--line);
 }
 
@@ -1427,7 +1427,7 @@ main > section[id] {
     display: none;
   }
 
-  .section-heading > .section-intro {
+  .section-heading>.section-intro {
     grid-column: 1;
     grid-row: 3;
   }
